@@ -1,0 +1,119 @@
+using System.Drawing;
+using System.Windows.Forms;
+
+namespace ChudoObuv5;
+
+partial class LoginForm {
+    private System.ComponentModel.IContainer components = null;
+
+    protected override void Dispose(bool disposing) {
+        if (disposing && (components != null)) {
+            components.Dispose();
+        }
+        base.Dispose(disposing);
+    }
+
+    #region Windows Form Designer generated code
+
+    private void InitializeComponent() {
+        System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(LoginForm));
+        picLogo = new PictureBox();
+        lblHint = new Label();
+        txtLogin = new TextBox();
+        btnEnter = new Button();
+        btnGuest = new Button();
+        lblGuestHint = new Label();
+        ((System.ComponentModel.ISupportInitialize)picLogo).BeginInit();
+        SuspendLayout();
+        // 
+        // picLogo
+        // 
+        picLogo.Image = (Image)resources.GetObject("picLogo.Image");
+        picLogo.Location = new Point(210, 10);
+        picLogo.Name = "picLogo";
+        picLogo.Size = new Size(100, 100);
+        picLogo.SizeMode = PictureBoxSizeMode.Zoom;
+        picLogo.TabIndex = 0;
+        picLogo.TabStop = false;
+        // 
+        // lblHint
+        // 
+        lblHint.AutoSize = true;
+        lblHint.Location = new Point(60, 125);
+        lblHint.Name = "lblHint";
+        lblHint.Size = new Size(200, 19);
+        lblHint.TabIndex = 1;
+        lblHint.Text = "Введите логин (без пароля)";
+        // 
+        // txtLogin
+        // 
+        txtLogin.Location = new Point(60, 152);
+        txtLogin.Name = "txtLogin";
+        txtLogin.Size = new Size(400, 26);
+        txtLogin.TabIndex = 2;
+        // 
+        // btnEnter
+        // 
+        btnEnter.BackColor = Color.FromArgb(112, 178, 175);
+        btnEnter.Location = new Point(60, 200);
+        btnEnter.Name = "btnEnter";
+        btnEnter.Size = new Size(190, 44);
+        btnEnter.TabIndex = 3;
+        btnEnter.Text = "Войти";
+        btnEnter.UseVisualStyleBackColor = false;
+        btnEnter.Click += btnEnter_Click;
+        // 
+        // btnGuest
+        // 
+        btnGuest.BackColor = Color.FromArgb(210, 246, 231);
+        btnGuest.Location = new Point(270, 200);
+        btnGuest.Name = "btnGuest";
+        btnGuest.Size = new Size(190, 44);
+        btnGuest.TabIndex = 4;
+        btnGuest.Text = "Войти как гость";
+        btnGuest.UseVisualStyleBackColor = false;
+        btnGuest.Click += GuestClick;
+        // 
+        // lblGuestHint
+        // 
+        lblGuestHint.AutoSize = true;
+        lblGuestHint.Location = new Point(60, 265);
+        lblGuestHint.Name = "lblGuestHint";
+        lblGuestHint.Size = new Size(320, 19);
+        lblGuestHint.TabIndex = 5;
+        lblGuestHint.Text = "Гость может только просматривать каталог товаров.";
+        // 
+        // LoginForm
+        // 
+        AcceptButton = btnEnter;
+        BackColor = Color.White;
+        AutoScaleDimensions = new SizeF(96F, 96F);
+        AutoScaleMode = AutoScaleMode.Dpi;
+        ClientSize = new Size(520, 300);
+        Controls.Add(lblGuestHint);
+        Controls.Add(btnGuest);
+        Controls.Add(btnEnter);
+        Controls.Add(txtLogin);
+        Controls.Add(lblHint);
+        Controls.Add(picLogo);
+        Font = new Font("Calibri", 10F);
+        FormBorderStyle = FormBorderStyle.FixedDialog;
+        MaximizeBox = false;
+        Icon = (Icon)resources.GetObject("$this.Icon");
+        Name = "LoginForm";
+        StartPosition = FormStartPosition.CenterScreen;
+        Text = "Чудо Обувь — Авторизация";
+        ((System.ComponentModel.ISupportInitialize)picLogo).EndInit();
+        ResumeLayout(false);
+        PerformLayout();
+    }
+
+    #endregion
+
+    private PictureBox picLogo;
+    private Label lblHint;
+    private TextBox txtLogin;
+    private Button btnEnter;
+    private Button btnGuest;
+    private Label lblGuestHint;
+}
